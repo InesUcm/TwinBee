@@ -1,5 +1,5 @@
 import Level from './level.js';
-import Title from './title.js';
+import Tittle from './tittle.js';
 import Boot from './boot.js'
 
 let config = {
@@ -17,7 +17,7 @@ let config = {
         height: 256,
 		zoom: 1
     },
-    scene: [Boot, Title, Level],
+    scene: [Boot, Tittle, Level],
     physics: { 
         default: 'arcade', 
         arcade: { 
